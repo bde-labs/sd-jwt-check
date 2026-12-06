@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sd-jwt-check"
+version = "0.1.0"
+description = "Offline RFC 9901 SD-JWT checker: Disclosure digests, unreferenced and repeated digests, salts and Key Binding sd_hash."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["sd-jwt", "jwt", "rfc9901", "selective-disclosure", "verifiable-credentials", "security", "cli", "linter"]
+
+[project.scripts]
+sd-jwt-check = "sd_jwt_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/sd-jwt-check"
+Issues = "https://github.com/bde-labs/sd-jwt-check/issues"
+
+[tool.setuptools]
+packages = ["sd_jwt_check"]
